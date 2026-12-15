@@ -15,4 +15,4 @@ i make websites, discord bots or really anything. most of it goes unfinished in 
 
 #### commissions
 
-open for discord bots, websites and desktop apps. the details are [on my site](https://ddepolarised.github.io/polars-site/more/commissions), or just [email me](mailto:ddepolarised@proton.me).
+open for discord bots, websites and desktop apps. the details are [in my discord](https://discord.gg/HKJ6Ctef7v), or just [email me](mailto:ddepolarised@proton.me).
